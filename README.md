@@ -14,19 +14,19 @@ full-stack applications and practical AI. Open to software engineering internshi
 
 | Project | Engineering focus |
 | --- | --- |
-| [QueueForge](https://github.com/aryan45sandilya/QueueForge) | Background jobs with PostgreSQL leases, Redis dispatch, retries and worker recovery. |
-| [AI Receptionist](https://github.com/aryan45sandilya/AI-Receptionist) | Streaming speech, tool-based scheduling, interruption handling and booking constraints. |
-| [Urban Heat and Energy](https://github.com/aryan45sandilya/Urban-Heat-Energy-Intelligence-Engine) | Reproducible data pipelines, chronological model evaluation and prediction explanations. |
-| [CodeReview.ai](https://github.com/aryan45sandilya/CodeReview.ai) | GitHub webhook processing, queued review workers and installation-scoped integrations. |
-| [FITMATCH](https://github.com/aryan45sandilya/FITMATCH) | Deterministic size recommendations from measurements and brand charts. |
-| [Champaran-Jayka](https://github.com/aryan45sandilya/Champaran-Jayka) | Client restaurant website with menu management, CSV imports and portion-based prices. |
+| [QueueForge](https://github.com/aryansandilya/QueueForge) | Background jobs with PostgreSQL leases, Redis dispatch, retries and worker recovery. |
+| [AI Receptionist](https://github.com/aryansandilya/AI-Receptionist) | Streaming speech, tool-based scheduling, interruption handling and booking constraints. |
+| [Urban Heat and Energy](https://github.com/aryansandilya/Urban-Heat-Energy-Intelligence-Engine) | Reproducible data pipelines, chronological model evaluation and prediction explanations. |
+| [CodeReview.ai](https://github.com/aryansandilya/CodeReview.ai) | GitHub webhook processing, queued review workers and installation-scoped integrations. |
+| [FITMATCH](https://github.com/aryansandilya/FITMATCH) | Deterministic size recommendations from measurements and brand charts. |
+| [Champaran-Jayka](https://github.com/aryansandilya/Champaran-Jayka) | Client restaurant website with menu management, CSV imports and portion-based prices. |
 
 ## Open-source contributions
 
-- [Origin checks for state-changing requests](https://github.com/Spyxpo/waffle/pull/525) — enforced browser-origin restrictions at the backend request boundary.
-- [Message deduplication during reconnect](https://github.com/Spyxpo/waffle/pull/472) — addressed repeated user messages during synchronization.
+- **Origin checks for state-changing requests** (Spyxpo Waffle) — enforced browser-origin restrictions at the backend request boundary.
+- **Message deduplication during reconnect** (Spyxpo Waffle) — addressed repeated user messages during synchronization.
 
-[Public pull requests](https://github.com/pulls?q=is%3Apr+author%3Aaryan45sandilya)
+[Public pull requests](https://github.com/pulls?q=is%3Apr+author%3Aaryansandilya)
 
 ## Experience
 
